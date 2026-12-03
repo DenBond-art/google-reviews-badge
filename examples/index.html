@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Google Reviews Badge — examples</title>
+  <style>
+    body { font: 16px/1.5 system-ui, sans-serif; max-width: 760px; margin: 40px auto; padding: 0 16px; }
+    .dark-bg { background: #15110e; padding: 24px; border-radius: 12px; }
+    section { margin: 32px 0; }
+  </style>
+</head>
+<body>
+  <h1>Google Reviews Badge</h1>
+  <p>Replace <code>YOUR_PLACE_ID</code> with your Google Place ID
+     (find it at <a href="https://pinrise.me/google-reviews-widget">pinrise.me/google-reviews-widget</a>).</p>
+
+  <section>
+    <h2>Light (default)</h2>
+    <div class="pinrise-reviews" data-place="YOUR_PLACE_ID" data-theme="light" data-lang="en"></div>
+  </section>
+
+  <section class="dark-bg">
+    <h2 style="color:#fff">Dark</h2>
+    <div class="pinrise-reviews" data-place="YOUR_PLACE_ID" data-theme="dark" data-lang="en"></div>
+  </section>
+
+  <section>
+    <h2>Compact, Spanish, with optional credit link</h2>
+    <div class="pinrise-reviews" data-place="YOUR_PLACE_ID" data-theme="compact" data-lang="es">
+      <a href="https://pinrise.me/es/widget-resenas-google">Widget de Pinrise</a>
+    </div>
+  </section>
+
+  <!-- one script tag for all badges; or use ../dist/reviews.js -->
+  <script src="../dist/reviews.js" async></script>
+</body>
+</html>
